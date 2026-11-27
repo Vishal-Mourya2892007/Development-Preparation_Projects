@@ -144,15 +144,3 @@ More projects and improvements will be added as I continue learning.
 - Repository: [Development Preparation Projects](https://github.com/Vishal-Mourya2892007/Development-Preparation_Projects)
 
 ---
-
-## ⭐ Support
-
-If you find this repository interesting, consider giving it a ⭐ on GitHub!
-
-Feel free to explore the projects and learn from the code.
-
----
-
-<p align="center">
-  <b>Keep Learning. Keep Building. Keep Growing. 🚀</b>
-</p>
