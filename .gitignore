@@ -1,0 +1,11 @@
+**/node_modules/
+**/.next/
+**/.vercel/
+**/dist/
+**/build/
+**/.env
+**/.env.*
+!**/.env.example
+**/.git-backup/
+Spotify_clone/songs/**/*.mp3
+Netflix-Clone/video/.env

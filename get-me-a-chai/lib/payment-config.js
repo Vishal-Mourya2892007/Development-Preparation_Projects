@@ -1,0 +1,1 @@
+export const MAX_PAYMENT_AMOUNT_INR = 500_000;
